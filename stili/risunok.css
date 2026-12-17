@@ -1,0 +1,6 @@
+.prilozhenie .otpechatok { --pri_navedenii: 0deg }
+.prilozhenie img { width: 100% }
+.risunok { --naklon: 1.5deg }
+.istoriya:nth-of-type(even) .risunok { --naklon: -1.5deg }
+.risunok img { filter: sepia(.17) }
+.vyrezka { --naklon: -.85deg; width: min(100%, 25rem); margin-inline: auto }

@@ -1,0 +1,27 @@
+a { text-decoration: none; color: inherit; text-underline-offset: .3em }
+button { font: inherit; color: inherit; cursor: pointer; border: 0; background: none }
+:focus-visible, label:has(input:focus-visible) {
+  outline: 3px solid var(--pechat);
+  outline-offset: 4px;
+}
+.znachki { position: absolute; width: 0; height: 0 }
+.znachok {
+  width: 1.3em; height: 1.3em; flex: none;
+  fill: none; stroke: currentColor;
+  stroke-linecap: round; stroke-linejoin: round; stroke-width: 1.65;
+}
+.knopka {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .7rem;
+  padding: .8rem 1.35rem;
+  color: var(--chernila);
+  border: 1px solid currentColor;
+  border-radius: .45rem;
+  font-weight: 500;
+  font-size: var(--ssylka);
+  line-height: 1.3;
+}
+.knopka:hover, .knopka:focus-visible { color: var(--list); background: var(--chernila) }
+.knopka:active { transform: translateY(1px) }

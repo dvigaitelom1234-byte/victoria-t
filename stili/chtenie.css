@@ -1,0 +1,20 @@
+#gazeta { height: 93dvh }
+.vybor { display: flex; gap: .3rem }
+.vybor label { padding: .5rem 1rem; border-radius: .35rem; cursor: pointer }
+.vybor label:has(:checked) { color: var(--list); background: var(--chernila) }
+.vybor label:hover { text-decoration: underline; text-underline-offset: .2em }
+label { position: relative }
+label input { position: absolute; width: 1px; height: 1px; opacity: 0 }
+article { padding: clamp(1.25rem, 5vw, 4rem); color: var(--tekst) }
+article h2 { margin-bottom: .65em }
+article p + p { margin-top: 1em }
+#gazeta:not(:has(#original:checked)) :is(.skan, .masshtab),
+#gazeta:has(#original:checked) article, .masshtab:has(:checked) .plyus { display: none }
+.masshtab { margin-left: auto; cursor: pointer }
+#gazeta:has(#original:checked) { height: fit-content }
+.skan label { display: block; cursor: zoom-in }
+.skan img { width: 100% }
+#gazeta:has(#masshtab:checked) .skan label { width: max(150%, 70rem); cursor: zoom-out }
+@media (max-width: 24rem) {
+  .vybor label { padding-inline: .5rem }
+}

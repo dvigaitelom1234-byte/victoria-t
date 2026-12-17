@@ -1,0 +1,19 @@
+.shapka nav { display: flex; gap: clamp(1.25rem, 2.3vw, 2.4rem); font-size: var(--ssylka) }
+.shapka nav a { display: inline-flex; align-items: center; min-height: 3rem; justify-content: center }
+.shapka nav a:hover, .podval a:hover { text-decoration: underline }
+.korotko { display: none }
+@media (max-width: 72rem) {
+  .shapka nav { font-size: 1.025rem; gap: 1.1rem }
+}
+@media (max-width: 63rem) {
+  header.shapka .stroka { padding-top: 1rem; row-gap: .6rem }
+  .shapka nav {
+    order: 1; width: 100%; justify-content: space-between;
+    border-top: 1px solid var(--liniya); gap: .45rem;
+  }
+  .shapka nav a { min-width: 2.75rem }
+}
+@media (max-width: 35rem) {
+  .shapka nav a span:first-child { display: none }
+  .shapka nav a .korotko { display: block }
+}

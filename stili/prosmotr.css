@@ -1,0 +1,30 @@
+html:has(dialog[open]) { overflow: hidden }
+dialog {
+  width: min(56rem, 96%);
+  max-width: none; max-height: 93dvh;
+  padding: 0; background: var(--list); color: var(--chernila);
+  border: none; border-radius: .75rem;
+}
+dialog::backdrop { background: rgb(10 25 36 / .76) }
+dialog[open] { display: flex; flex-direction: column; overflow: hidden }
+.panel {
+  background: var(--bumaga); padding: .72rem 1rem;
+  border-bottom: 1px solid var(--liniya);
+  gap: .5rem; font-size: 1.125rem;
+}
+.zakryt, .masshtab {
+  display: grid; place-items: center;
+  width: 2.75rem; height: 2.75rem;
+  border-radius: 50%;
+}
+.zakryt:hover, .masshtab:hover { color: var(--list); background: var(--chernila) }
+.prosmotr { overflow: auto; overscroll-behavior: contain }
+.prosmotr:focus-visible { outline-offset: -3px }
+#fotografiya figcaption { padding: 1.2rem 1.6rem 1.6rem; font-size: 1.15rem }
+.izobrazhenie { width: fit-content; max-width: min(96%, 75rem) }
+figure.prosmotr { background: var(--otpechatok); padding: clamp(.5rem, 1.4vw, 1.25rem) }
+.izobrazhenie img { margin-inline: auto; max-width: 100%; max-height: max(45dvh, calc(93dvh - 10.25rem)) }
+.izobrazhenie .avtograf {
+  padding: clamp(.5rem, 1vw, 1rem) 2% 0;
+  font-size: clamp(1.08rem, min(5vw, 4.5dvh), 1.95rem);
+}

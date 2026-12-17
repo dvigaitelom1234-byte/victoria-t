@@ -1,0 +1,19 @@
+.shapka {
+  background: var(--bumaga);
+  border-bottom: 1px solid var(--liniya);
+  color: var(--chernila);
+}
+.shapka .stroka { min-height: 6rem; gap: 1rem; flex-wrap: wrap }
+.marka { display: inline-flex; gap: .8rem; align-items: center; flex: none }
+.marka span { font: 650 2rem/.97 var(--kniga); letter-spacing: -.035em }
+.marka small {
+  display: block;
+  font: 450 .905rem/1.1 "Golos Text", sans-serif;
+  letter-spacing: .04em;
+  margin-top: .25rem;
+}
+@media (max-width: 72rem) {
+  .shapka .knopka { padding: .75rem 1rem; font-size: 1rem }
+  .marka span { font-size: 1.75rem }
+  .marka img { width: 2.5rem }
+}

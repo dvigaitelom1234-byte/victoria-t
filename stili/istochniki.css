@@ -1,0 +1,17 @@
+.istochniki { background: var(--bumaga); border-top: 1px solid var(--liniya); padding-block: var(--otstup) }
+.spravka { display: grid; grid-template-columns: 30% 1fr; gap: 6% }
+.dokument {
+  display: flex; align-items: baseline; justify-content: space-between;
+  gap: .8rem; padding-block: .8rem;
+  font-size: var(--ssylka); color: var(--chernila);
+}
+.dokument + .dokument { border-top: 1px solid var(--liniya) }
+.dokument small { flex: none; font-size: var(--podpis); color: var(--vtorichnyj) }
+.dokument:hover span, .dokument:focus-visible span { text-decoration: underline }
+.primechanie { color: var(--vtorichnyj); font-size: var(--podpis) }
+@media (max-width: 55rem) {
+  .spravka { grid-template-columns: 100%; gap: 1.25rem }
+}
+@media (max-width: 35rem) {
+  .dokument { display: grid; gap: .2rem }
+}

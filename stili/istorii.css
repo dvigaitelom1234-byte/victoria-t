@@ -1,0 +1,23 @@
+.istoriya {
+  display: grid;
+  grid-template-columns: minmax(0, 1.13fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 2rem clamp(2.5rem, 5.3vw, 5rem);
+  padding-block: var(--otstup);
+}
+.istoriya + .istoriya { border-top: 1px solid var(--liniya) }
+.rasskaz h2 {
+  font-size: clamp(2.4rem, 3.9vw, 3.65rem);
+  line-height: 1.06; letter-spacing: -.03em;
+  margin-bottom: clamp(1.4rem, 2vw, 2rem);
+}
+.rasskaz p + p { margin-top: .85em }
+.rasskaz .knopka { margin-top: 1.8rem }
+.podskazka_gazety { margin-top: .85em }
+.podskazka_gazety .snizu { display: none }
+@media (max-width: 60rem) {
+  .istoriya { grid-template-columns: 100%; max-width: 40rem }
+  .rasskaz h2 { font-size: clamp(2rem, 9.5vw, 3.7rem) }
+  .podskazka_gazety .sprava { display: none }
+  .podskazka_gazety .snizu { display: inline }
+}

@@ -1,0 +1,21 @@
+@media (max-width: 28rem) {
+  .marka { gap: .6rem }
+  .marka img { width: 2.25rem }
+  .marka span { font-size: 1.58rem }
+  .marka small { font-size: .82rem }
+  .shapka .knopka { min-height: 2.75rem; padding: .68rem .82rem; gap: .45rem }
+  .istoriya .knopka { padding-inline: .85rem; font-size: 1rem }
+  .podval span { max-width: 60% }
+}
+@media (max-width: 23rem) {
+  .shapka .znachok { display: none }
+  .marka { gap: .4rem }
+  .marka span { font-size: 1.36rem }
+  .marka img { width: 1.8rem }
+  .shapka .knopka { padding-inline: .6rem; font-size: .94rem }
+  .perehod { font-size: 1rem; gap: .6rem; padding: .9rem }
+}
+@media (max-width: 24rem) {
+  .perehod span:first-child { display: none }
+  .perehod .korotko { display: inline }
+}

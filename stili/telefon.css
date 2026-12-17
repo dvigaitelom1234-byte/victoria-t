@@ -1,0 +1,16 @@
+@media (max-width: 55rem) {
+  :root { --pole: max(5.5vw, 1.15rem); --otstup: 2.7rem }
+  .polya { max-width: 38rem }
+  .razvorot { grid-template-columns: 100%; row-gap: 2.45rem }
+  .vstuplenie h1 { font-size: clamp(2rem, 9.5vw, 3.7rem) }
+  .vstuplenie p { max-width: none }
+  .perehod { padding: .9rem 1.3rem; font-size: 1.1rem }
+  .razvorot .otpechatok { width: 96%; margin-left: .5%; --naklon: 2deg }
+  .avtograf { font-size: clamp(1.08rem, 5vw, 1.95rem) }
+  #fotografiya figcaption { padding: 1rem; font-size: 1.125rem }
+  .shapka .stroka { gap: .5rem }
+  .panel { padding: .6rem; font-size: 1rem }
+}
+@media (min-width: 55rem) and (max-width: 63rem) {
+  .perehod { padding-inline: 1.25rem; font-size: 1.1rem }
+}

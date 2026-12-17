@@ -1,0 +1,5 @@
+footer { background: var(--chernila); color: var(--bumaga); padding-block: 1.2rem }
+footer :focus-visible { outline-color: var(--list) }
+.podval { gap: .5rem 1rem; font-size: var(--podpis); flex-wrap: wrap }
+.podval a { display: flex; align-items: center; min-height: 2.8rem; gap: .5rem }
+.podval svg { transform: rotate(180deg) }
