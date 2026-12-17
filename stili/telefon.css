@@ -2,7 +2,7 @@
   :root { --pole: max(5.5vw, 1.15rem); --otstup: 2.7rem }
   .polya { max-width: 38rem }
   .razvorot { grid-template-columns: 100%; row-gap: 2.45rem }
-  .vstuplenie h1 { font-size: clamp(2rem, 9.5vw, 3.7rem) }
+  .vstuplenie h1 { font-size: clamp(2rem, 10.4vw, 4rem) }
   .vstuplenie p { max-width: none }
   .perehod { padding: .9rem 1.3rem; font-size: 1.1rem }
   .razvorot .otpechatok { width: 96%; margin-left: .5%; --naklon: 2deg }

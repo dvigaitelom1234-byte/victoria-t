@@ -4,14 +4,13 @@
   gap: 6%;
   padding-block: var(--otstup);
 }
-.oglavlenie h2 { line-height: 1.1 }
 .oglavlenie ol { padding: 0; list-style: none }
 .oglavlenie li + li { border-top: 1px solid var(--liniya) }
 .oglavlenie a {
   display: flex; align-items: center; justify-content: space-between;
   gap: 1rem; padding-block: 1.2rem;
-  font: 520 clamp(1.45rem, 2.33vw, 2.1rem)/1.2 var(--kniga);
-  color: var(--chernila); letter-spacing: -.015em;
+  font: 600 clamp(1.5rem, 2.45vw, 2.25rem)/1.2 var(--kniga);
+  color: var(--chernila);
   text-wrap: pretty;
 }
 .oglavlenie .znachok { font-size: var(--ssylka); transform: rotate(180deg) }

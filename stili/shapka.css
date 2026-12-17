@@ -5,10 +5,10 @@
 }
 .shapka .stroka { min-height: 6rem; gap: 1rem; flex-wrap: wrap }
 .marka { display: inline-flex; gap: .8rem; align-items: center; flex: none }
-.marka span { font: 650 2rem/.97 var(--kniga); letter-spacing: -.035em }
+.marka span { font: 650 2rem/1 var(--kniga); letter-spacing: -.02em }
 .marka small {
   display: block;
-  font: 450 .905rem/1.1 "Golos Text", sans-serif;
+  font: 450 .95rem/1.1 var(--nabor);
   letter-spacing: .04em;
   margin-top: .25rem;
 }

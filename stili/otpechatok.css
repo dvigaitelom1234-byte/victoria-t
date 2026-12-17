@@ -1,4 +1,4 @@
-:root { --otpechatok: #fffefb }
+:root { --otpechatok: #fffefb; --shirina-pechati: 21.5% }
 .otpechatok {
   position: relative; display: block; padding: 2.6% 2.6% 0;
   background: var(--otpechatok); transform: rotate(var(--naklon, 2.5deg));
@@ -13,8 +13,9 @@
   color: #324d67;
   font: 500 clamp(1.2rem, 2.05vw, 1.95rem)/1.2 Caveat, cursive;
 }
+.vvedenie .avtograf { padding-inline-end: var(--shirina-pechati) }
 .shtempel {
-  position: absolute; width: 21.5%; right: -4.5%; bottom: -12.5%;
+  position: absolute; width: var(--shirina-pechati); right: -4.5%; bottom: -12.5%;
   color: var(--pechat); transform: rotate(-17deg);
   opacity: .97; mix-blend-mode: multiply;
 }

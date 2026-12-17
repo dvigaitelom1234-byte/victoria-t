@@ -6,13 +6,14 @@
   --list: #fdfcf9;
   --pechat: #974d3d;
   --liniya: #d3d5d0;
-  --kniga: "Source Serif 4", Georgia, serif;
+  --kniga: "Cormorant Garamond", Georgia, serif;
+  --nabor: "Source Sans 3", Arial, sans-serif;
   --pole: clamp(1.25rem, 6.6vw, 7rem);
   --otstup: clamp(3rem, 5.2vw, 5rem);
-  --ritm: clamp(1.25rem, 1.125rem + .48vw, 1.5625rem);
+  --ritm: clamp(1.25rem, 1.125rem + .42vw, 1.5rem);
   --podpis: clamp(1rem, .875rem + .25vw, 1.125rem);
   --ssylka: clamp(1.0625rem, .975rem + .22vw, 1.1875rem);
-  font: 100%/1.5 "Golos Text", Arial, sans-serif;
+  font: 100%/1.5 var(--nabor);
   color: var(--tekst);
   background: var(--list);
   scrollbar-color: #70808d var(--bumaga);
@@ -21,8 +22,8 @@
 body, figure, h1, h2, p, ol { margin: 0 }
 .polya { width: min(79rem, 100% - var(--pole) * 2); margin-inline: auto }
 .stroka { display: flex; align-items: center; justify-content: space-between }
-h1, h2 { font-family: var(--kniga); color: var(--chernila); text-wrap: balance; font-weight: 550 }
-h2 { font-size: clamp(2.15rem, 3.65vw, 3.35rem); line-height: 1.07; letter-spacing: -.025em }
+h1, h2 { font-family: var(--kniga); color: var(--chernila); text-wrap: balance; font-weight: 600; letter-spacing: -.015em }
+h2 { font-size: clamp(2.25rem, 3.85vw, 3.55rem); line-height: 1.1 }
 p { font-size: var(--ritm); text-wrap: pretty }
 h1, h2, p, a, summary { overflow-wrap: anywhere }
 img { display: block; height: auto }
